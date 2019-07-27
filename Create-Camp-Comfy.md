@@ -1,1 +1,1 @@
-![Camp Comfy](https://photos.app.goo.gl/wKMBYdKy92MJHXxt6)
+![Camp Comfy](https://raw.github.com/comfycoder/camp-comfy-ng8-material/wiki/Create-Camp-Comfy/wiki_files/Snap1.jpg)
