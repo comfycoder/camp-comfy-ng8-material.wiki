@@ -1,1 +1,1 @@
-![Create Camp Comfy](https://github.com/comfycoder/camp-comfy-ng8-material/blob/master/wiki_files/Snap1.jpg?raw=true) <!-- .element height="25%" width="25%" -->
+<img src="https://github.com/comfycoder/camp-comfy-ng8-material/blob/master/wiki_files/Snap1.jpg?raw=true" width="400">
